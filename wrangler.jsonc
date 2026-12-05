@@ -1,11 +1,10 @@
 {
   "$schema": "./node_modules/wrangler/config-schema.json",
   "name": "espaco-escolar",
-  "compatibility_date": "2026-12-05",
+  "compatibility_date": "2026-12-01",
+  "main": "functions/api/reservas.js",
   "assets": {
-    "directory": ".",
-    "binding": "ASSETS",
-    "run_worker_first": ["/api/*"]
+    "directory": "."
   },
   "kv_namespaces": [
     {
