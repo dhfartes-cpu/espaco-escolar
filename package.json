@@ -1,6 +1,6 @@
 {
-  "name": "elunari-espacos-cloudflare",
+  "name": "espaco-escolar",
   "version": "1.0.0",
   "private": true,
-  "dependencies": {}
+  "scripts": {}
 }
