@@ -2,10 +2,6 @@
   "$schema": "./node_modules/wrangler/config-schema.json",
   "name": "espaco-escolar",
   "compatibility_date": "2026-12-01",
-  "assets": {
-    "directory": ".",
-    "binding": "ASSETS"
-  },
   "kv_namespaces": [
     {
       "binding": "ESPACOS_KV",
